@@ -1,4 +1,4 @@
-# 「12月20日」最高速度18.8M/S，2026年SingBox节点每日更新订阅免费节点链接，代理机场推荐  更新时间 2026-12-20 08:50:00
+# 「12月26日」最高速度22.5M/S，2026年SingBox节点每日更新订阅免费节点链接，代理机场推荐  更新时间 2026-12-26 08:21:52
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://singboxnode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://singboxnode.github.io/uploads/2026/12/0-20261220.yaml
-- https://singboxnode.github.io/uploads/2026/12/1-20261220.yaml
-- https://singboxnode.github.io/uploads/2026/12/2-20261220.yaml
-- https://singboxnode.github.io/uploads/2026/12/3-20261220.yaml
-- https://singboxnode.github.io/uploads/2026/12/4-20261220.yaml
+- https://singboxnode.github.io/uploads/2026/12/0-20261226.yaml
+- https://singboxnode.github.io/uploads/2026/12/1-20261226.yaml
+- https://singboxnode.github.io/uploads/2026/12/2-20261226.yaml
+- https://singboxnode.github.io/uploads/2026/12/3-20261226.yaml
+- https://singboxnode.github.io/uploads/2026/12/4-20261226.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://singboxnode.github.io/uploads/2026/12/0-20261220.txt
-- https://singboxnode.github.io/uploads/2026/12/1-20261220.txt
-- https://singboxnode.github.io/uploads/2026/12/2-20261220.txt
-- https://singboxnode.github.io/uploads/2026/12/3-20261220.txt
-- https://singboxnode.github.io/uploads/2026/12/4-20261220.txt
+- https://singboxnode.github.io/uploads/2026/12/0-20261226.txt
+- https://singboxnode.github.io/uploads/2026/12/1-20261226.txt
+- https://singboxnode.github.io/uploads/2026/12/2-20261226.txt
+- https://singboxnode.github.io/uploads/2026/12/3-20261226.txt
+- https://singboxnode.github.io/uploads/2026/12/4-20261226.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://singboxnode.github.io/uploads/2026/12/20261220.json
+- https://singboxnode.github.io/uploads/2026/12/20261226.json
 
 ## 更多Clash节点订阅 ：
 
